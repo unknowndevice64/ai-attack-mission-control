@@ -1,0 +1,45 @@
+name: Propose a defensive control
+description: Suggest a testable, platform-specific security control.
+title: "[Control]: "
+labels: ["control-proposal"]
+body:
+  - type: textarea
+    id: threat
+    attributes:
+      label: Threat and objective
+      description: What behavior should this control prevent or detect?
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and version
+      placeholder: WAF/proxy/SIEM/cloud service and version
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Proposed implementation
+      description: Include assumptions and required dependencies. Do not include secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation steps and expected telemetry
+      description: Describe safe testing in an authorized environment.
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: False positives, limitations, rollback
+      description: Explain likely impact and how to safely disable the control.
+    validations:
+      required: true
+  - type: input
+    id: sources
+    attributes:
+      label: Sources and last-reviewed date
+      placeholder: Official advisory, docs, research URL; YYYY-MM-DD
