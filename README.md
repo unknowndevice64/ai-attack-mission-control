@@ -8,7 +8,7 @@
 
 A community-driven library for security, SRE, SOC, cloud and application teams to turn observed attack patterns into controls they can assess, test and adapt.
 
-[📊 Visual Dashboard](docs/index.html) · [🛡️ Start with SSRF](controls/ssrf/README.md) · [🤝 Contribute](CONTRIBUTING.md)
+[📊 Live Visual Dashboard](https://unknowndevice64.github.io/test-repo/) · [Dashboard source](docs/index.html) · [🛡️ Start with SSRF](controls/ssrf/README.md) · [🤝 Contribute](CONTRIBUTING.md)
 
 ![Status](https://img.shields.io/badge/status-community%20draft-2563eb?style=flat-square)
 ![Scope](https://img.shields.io/badge/focus-defensive%20security-0f766e?style=flat-square)
