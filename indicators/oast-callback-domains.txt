@@ -1,0 +1,46 @@
+# AI Attack Mission Control — OAST / callback / tunnel indicators
+# Status: community-supplied starter list, not a verified malicious-domain feed.
+# Last reviewed: 2026-12-29
+# Use: detection, hunting, and controlled policy tuning. Do not blindly block.
+# Many listed services are legitimate security testing, webhook, tunnelling,
+# DNS-alias, local-development, or monitoring tools. Validate business use.
+# Prefer exact FQDN/domain-boundary matching. Attackers can use custom domains.
+# Add provenance and review dates when updating this file.
+
+oast.pro
+oast.live
+oast.site
+oast.online
+oast.fun
+oast.me
+interact.sh
+interactsh.com
+burpcollaborator.net
+oastify.com
+dnslog.cn
+ceye.io
+eyes.sh
+bxss.me
+tu4.org
+canarytokens.com
+webhook.site
+requestbin.net
+pipedream.net
+beeceptor.com
+postb.in
+nip.io
+sslip.io
+xip.io
+traefik.me
+localtest.me
+lvh.me
+vcap.me
+lacolhost.com
+rbndr.us
+1u.ms
+rebind.network
+ngrok.io
+ngrok-free.app
+trycloudflare.com
+loca.lt
+localhost.run
