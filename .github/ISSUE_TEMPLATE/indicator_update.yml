@@ -1,0 +1,44 @@
+name: Indicator update
+description: Propose a sourced, dated update to a detection indicator.
+title: "[Indicator]: "
+labels: ["indicator-update"]
+body:
+  - type: input
+    id: indicator
+    attributes:
+      label: Indicator
+      description: Exact domain, IP, hash, or other indicator. Do not include private victim data.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Provide a reputable source with context.
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: Confidence
+      options:
+        - High
+        - Medium
+        - Low
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and possible legitimate use
+      description: Explain what it indicates, what it does not prove, and potential false positives.
+    validations:
+      required: true
+  - type: input
+    id: reviewed
+    attributes:
+      label: Last reviewed date
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
